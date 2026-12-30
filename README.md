@@ -1,3 +1,7 @@
+> **ToolBench · Custom product search**
+> This checkout adds a [tool definition](data/toolenv/tools/Customized/product_search.json) and [Python implementation](data/toolenv/tools/Customized/product_search/api.py). Compare the required arguments in the definition with the function signature before registering the tool.
+> [Data layout](#data) · [Installation](#install) · [Upstream ToolBench](https://github.com/OpenBMB/ToolBench)
+
 <div align= "center">
     <h1> 🛠️ToolBench🤖</h1>
 </div>
