@@ -1,4 +1,7 @@
-> **ToolBench · Custom product search**
+> **ToolBench · Review the product search integration**
+>
+> Before making a request, draw three columns for the declared input, the Python parameter and the value sent to the service. Trace one ordinary query and one query with an optional field omitted. A missing value and an empty string can take different paths. This exercise only requires reading the files.
+>
 > This checkout adds a [tool definition](data/toolenv/tools/Customized/product_search.json) and [Python implementation](data/toolenv/tools/Customized/product_search/api.py). Compare the required arguments in the definition with the function signature before registering the tool.
 > [Data layout](#data) · [Installation](#install) · [Upstream ToolBench](https://github.com/OpenBMB/ToolBench)
 
